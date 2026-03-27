@@ -1,0 +1,126 @@
+﻿.venv\Scripts\python.exe
+ : Traceback (most 
+recent call last):
+At line:1 char:1
++ .venv\Scripts\python.e
+xe run.py > error.log 
+2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo      
+        : NotSpecified: 
+(Tra    ceback (most 
+recent ca    ll 
+last)::String) [],     
+RemoteException
+    + 
+FullyQualifiedErrorI    
+d : NativeCommandError
+ 
+  File 
+"E:\Jarvis\run.py", 
+line 4, in <module>
+    uvicorn.run("app.mai
+n:app", host="0.0.0.0", 
+port=8006, reload=False)
+  File "E:\Jarvis\.venv\
+lib\site-packages\uvicor
+n\main.py", line 606, 
+in run
+    server.run()
+  File "E:\Jarvis\.venv\
+lib\site-packages\uvicor
+n\server.py", line 75, 
+in run
+    return asyncio_run(s
+elf.serve(sockets=socket
+s), loop_factory=self.co
+nfig.get_loop_factory())
+  File "E:\Jarvis\.venv\
+lib\site-packages\uvicor
+n\_compat.py", line 60, 
+in asyncio_run
+    return loop.run_unti
+l_complete(main)
+  File "C:\Users\Waliu\A
+ppData\Local\Programs\Py
+thon\Python310\lib\async
+io\base_events.py", 
+line 649, in 
+run_until_complete
+    return 
+future.result()
+  File "E:\Jarvis\.venv\
+lib\site-packages\uvicor
+n\server.py", line 79, 
+in serve
+    await 
+self._serve(sockets)
+  File "E:\Jarvis\.venv\
+lib\site-packages\uvicor
+n\server.py", line 86, 
+in _serve
+    config.load()
+  File "E:\Jarvis\.venv\
+lib\site-packages\uvicor
+n\config.py", line 441, 
+in load
+    self.loaded_app = im
+port_from_string(self.ap
+p)
+  File "E:\Jarvis\.venv\
+lib\site-packages\uvicor
+n\importer.py", line 
+19, in 
+import_from_string
+    module = importlib.i
+mport_module(module_str)
+  File "C:\Users\Waliu\A
+ppData\Local\Programs\Py
+thon\Python310\lib\impor
+tlib\__init__.py", line 
+126, in import_module
+    return _bootstrap._g
+cd_import(name[level:], 
+package, level)
+  File "<frozen 
+importlib._bootstrap>", 
+line 1050, in 
+_gcd_import
+  File "<frozen 
+importlib._bootstrap>", 
+line 1027, in 
+_find_and_load
+  File "<frozen 
+importlib._bootstrap>", 
+line 1006, in 
+_find_and_load_unlocked
+  File "<frozen 
+importlib._bootstrap>", 
+line 688, in 
+_load_unlocked
+  File "<frozen importli
+b._bootstrap_external>",
+ line 883, in 
+exec_module
+  File "<frozen 
+importlib._bootstrap>", 
+line 241, in _call_with_
+frames_removed
+  File "E:\Jarvis\app\ma
+in.py", line 35, in 
+<module>
+    from app.services.gr
+oq_service import 
+GroqService
+  File "E:\Jarvis\app\se
+rvices\groq_service.py",
+ line 120
+    for chunk in chain.s
+tream("histroy":message,
+"question":question):
+                        
+               ^
+SyntaxError: invalid 
+syntax
